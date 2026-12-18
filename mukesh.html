@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mukesh Chauhan | Portfolio</title>
+
+<link rel="stylesheet" href="mukesh.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="nav">
+        <div class="logo">MUKESH<span>.</span></div>
+
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#game">Play Game</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu" onclick="toggleMenu()">☰</div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="hero-container">
+
+<div>
+    <div class="badge">Available for Opportunities</div>
+
+    <h1>MUKESH <span>CHAUHAN</span></h1>
+
+    <div class="typing">
+        I'm a <span id="typingText"></span>
+    </div>
+
+    <p>
+        BCA student passionate about programming,
+        web development and software technologies.
+        I build modern and practical projects.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn primary">
+            Explore Projects
+        </a>
+
+        <a href="mukesh.pdf" download class="btn outline">
+            Download Resume
+        </a>
+    </div>
+</div>
+
+<div class="profile">
+    <div class="profile-inner">
+        <img src="sama.jpg" alt="Mukesh Chauhan">
+        <h2>Mukesh Chauhan</h2>
+        <p>BCA Student & Developer</p>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+<div class="title">
+    <h2>About <span>Me</span></h2>
+    <p>Who I am and what I am working toward</p>
+</div>
+
+<div class="about">
+
+<div class="box">
+    <h3>👨‍💻 Who I Am</h3>
+    <p>
+        I am Mukesh Chauhan, a BCA student
+        interested in programming, web development
+        and software engineering.
+    </p>
+</div>
+
+<div class="box">
+    <h3>🚀 My Goal</h3>
+    <p>
+        My goal is to become a professional
+        software developer and build real-world
+        applications.
+    </p>
+</div>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+
+<div class="title">
+    <h2>My <span>Education</span></h2>
+</div>
+
+<div class="timeline">
+
+<div class="item">
+    <h3>Bachelor of Computer Applications</h3>
+    <span>Currently Pursuing</span>
+    <p>Manglayatan University</p>
+</div>
+
+<div class="item">
+    <h3>12th Standard</h3>
+    <span>2025</span>
+</div>
+
+<div class="item">
+    <h3>10th Standard</h3>
+    <span>2023</span>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+<div class="title">
+    <h2>Technical <span>Skills</span></h2>
+</div>
+
+<div class="skills">
+
+<div class="skill"><h3>C Programming</h3></div>
+<div class="skill"><h3>C++</h3></div>
+<div class="skill"><h3>Java</h3></div>
+<div class="skill"><h3>Python</h3></div>
+<div class="skill"><h3>HTML</h3></div>
+<div class="skill"><h3>CSS</h3></div>
+<div class="skill"><h3>JavaScript</h3></div>
+<div class="skill"><h3>Backend</h3></div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+<div class="title">
+    <h2>Featured <span>Projects</span></h2>
+</div>
+
+<div class="projects">
+
+<div class="project">
+    <h3>🏨 Hotel Management</h3>
+    <p>Hotel booking and management system.</p>
+    <div class="tags">HTML | CSS | JavaScript</div>
+</div>
+
+<div class="project">
+    <h3>🏥 Hospital Management</h3>
+    <p>Hospital and patient management system.</p>
+    <div class="tags">HTML | CSS | JavaScript</div>
+</div>
+
+<div class="project">
+    <h3>🎓 Student Management</h3>
+    <p>Student information management application.</p>
+    <div class="tags">Python | Database</div>
+</div>
+
+<div class="project">
+    <h3>🏫 Smart School</h3>
+    <p>School management application.</p>
+    <div class="tags">Python</div>
+</div>
+
+<div class="project">
+    <h3>📚 Library Management</h3>
+    <p>Digital library management system.</p>
+    <div class="tags">HTML | CSS | JS</div>
+</div>
+
+<div class="project">
+    <h3>🎬 Smart Video Editor</h3>
+    <p>Modern video editing website concept.</p>
+    <div class="tags">HTML | CSS | JS</div>
+</div>
+
+</div>
+</section>
+
+<!-- GAME -->
+<section id="game">
+
+    <!-- PLAY GAME -->
+    <section id="game">
+    
+        <div class="title reveal">
+            <h2>Take a <span>Break & Play</span></h2>
+            <p>Enter the 3D Neon Snake gaming arena.</p>
+        </div>
+    
+        <div class="game-wrap reveal">
+    
+            <h3>🐍 3D NEON SNAKE</h3>
+            <p>Use arrow keys or touch controls. Collect purple energy orbs!</p>
+    
+            <div class="game-score-panel">
+                ⚡ SCORE <span id="gameScore">0</span>
+            </div>
+    
+            <canvas
+                id="snakeCanvas"
+                width="480"
+                height="480"
+                aria-label="3D Neon Snake game board">
+            </canvas>
+    
+            <div class="game-controls">
+                <button id="startGame" type="button">▶ Start / Restart</button>
+                <button id="pauseGame" type="button">Ⅱ Pause</button>
+            </div>
+    
+            <div class="direction-pad" aria-label="Touch controls">
+                <span class="empty"></span>
+                <button type="button" data-dir="up">↑</button>
+                <span class="empty"></span>
+    
+                <button type="button" data-dir="left">←</button>
+                <button type="button" data-dir="down">↓</button>
+                <button type="button" data-dir="right">→</button>
+            </div>
+    
+            <p id="gameMessage" aria-live="polite">
+                Press Start to play.
+            </p>
+    
+        </div>
+    </section>
+
+<!-- RESUME -->
+<section id="resume">
+
+<div class="title">
+    <h2>My <span>Resume</span></h2>
+</div>
+
+<div class="resume">
+    <h2>Ready to Connect?</h2>
+
+    <p>
+        Explore my education, skills and projects
+        through my resume.
+    </p>
+
+    <a href="mukesh.pdf" download class="btn primary">
+        Download My Resume
+    </a>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+<div class="title">
+    <h2>Contact <span>Me</span></h2>
+</div>
+
+<div class="contact">
+
+<div class="contact-box">
+    <h3>Get In Touch</h3>
+
+    <p>Email:
+        <a href="mailto:chauhanmukesh02779@gmail.com">
+        chauhanmukesh02779@gmail.com
+        </a>
+    </p>
+
+    <p>Location: India</p>
+</div>
+
+<div class="contact-box">
+    <h3>Social Profiles</h3>
+
+    <a href="https://github.com/mupython121"
+    target="_blank"
+    rel="noopener noreferrer">
+    <i class="fa-brands fa-github"></i>
+    GitHub Profile
+ </a>
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/" target="_blank">
+        View LinkedIn
+        </a>
+    </p>
+</div>
+
+</div>
+</section>
+
+<!-- WHATSAPP -->
+<a
+  href="https://wa.me/+916306911329?text=Hello%20Mukesh!%20I%20visited%20your%20portfolio."
+  class="whatsapp-btn"
+  target="_blank"
+  rel="noopener noreferrer">
+
+  <span>💬</span> Message Me on WhatsApp
+
+</a>
+<footer>
+    <span>Mukesh Chauhan</span>
+    — Portfolio & Resume
+</footer>
+
+<!-- ANALYTICS: Configure GA4 Measurement ID in script.js -->
+<script src="mukesh.js"></script>
+
+</body>
+</html>
